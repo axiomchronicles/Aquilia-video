@@ -7,7 +7,7 @@ import {
   VIDEO_HEIGHT,
   VIDEO_WIDTH,
 } from "../../types/constants";
-import { Main } from "./MyComp/Main";
+import { Main } from "./AquiliaVideo/Main";
 import { NextLogo } from "./MyComp/NextLogo";
 
 export const RemotionRoot: React.FC = () => {

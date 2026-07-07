@@ -14,7 +14,7 @@ import {
 } from "../../types/constants";
 import { RenderControls } from "../components/RenderControls";
 import { Tips } from "../components/Tips";
-import { Main } from "../remotion/MyComp/Main";
+import { Main } from "../remotion/AquiliaVideo/Main";
 
 const Home: NextPage = () => {
   const [text, setText] = useState<string>(defaultMyCompProps.title);
